@@ -1,0 +1,7 @@
+name = "theorem"
+version = "0.1.0"
+defaultTargets = ["theorem"]
+
+[[lean_lib]]
+name = "theorem"
+
